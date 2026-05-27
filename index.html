@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>WhatsApp Web</title>
+	<link rel="stylesheet" href="styles.css">
+	<link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.min.css">
+</head>
+
+<body>
+	<div class="container">
+		<aside class="sidebar">
+			<div class="toolbar-container">
+				<img class="user-photo" src="img/avatar1.png">
+				<div class="auxicons-toolbar-container">
+					<i class="ri-loader-2-line"></i>
+					<i class="ri-chat-2-fill"></i>
+					<i class="ri-more-2-fill"></i>
+				</div>
+			</div>
+			<div class="notification-container">
+				<i class="ri-notification-off-line"></i>
+				<p class="receive-notification">Receba notificações de novas mensagens</p>
+				<p class="receive-notification">Ativar notificações na área de trabalho <i
+						class="ri-arrow-drop-right-line"></i></p>
+			</div>
+
+			<div class="search-container">
+				<i class="ri-search-line" id="contact-search"></i>
+				<input type="text" name="search" id="search" placeholder="Procurar ou começar uma nova conversa">
+			</div>
+			<div class="contact-container">
+				<div class="contact-box active-chat">
+					<img src="img/avatar2.png" class="user-photo">
+					<div class="user-info">
+						<p class="user-name">My mother</p>
+						<p class="user-menssagepreview"><i class="ri-check-double-line"></i>Onde vc esta??</p>
+					</div>
+					<div class="message-info">
+						<p class="message-time">22:42</p>
+					</div>
+				</div>
+				<div class="contact-box">
+					<img src="img/avatar3.png" class="user-photo">
+					<div class="user-info">
+						<p class="user-name">Gabriel</p>
+						<p class="user-menssagepreview">Atualiza o cod pra mim</p>
+					</div>
+					<div class="message-info">
+						<p class="message-time">12:36</p>
+						<p class="message-pending">3</p>
+					</div>
+				</div>
+				<div class="contact-box">
+					<img src="img/avatar4.png" class="user-photo">
+					<div class="user-info">
+						<p class="user-name">Avó</p>
+						<p class="user-menssagepreview">Oi</p>
+					</div>
+					<div class="message-info">
+						<p class="message-time">11:57</p>
+						<p class="message-pending">7</p>
+					</div>
+				</div>
+			</div>
+		</aside>
+		<main class="chat-container">
+			<nav class="chat-navbar">
+				<div class="contactinfo-container">
+					<img class="user-photo" src="img/avatar2.png">
+					<p class="user-name">My mother</p>
+				</div>
+				<ul class="chattools-container">
+					<li><i class="ri-search-line"></i></li>
+					<li><i class="ri-attachment-2"></i></li>
+					<li><i class="ri-more-2-fill"></i></li>
+				</ul>
+			</nav>
+			<div class="messages-container">
+				<div class="bg-image"></div>
+				<div class="chat-messages">
+					<p class="guest-message">Pega a roupa pra mim</p>
+					<p class="user-messages">Onde vc esta??</p>
+				</div>
+			</div>
+			<div class="sendmessage-container">
+				<i class="ri-emoji-sticker-line"></i>
+				<input id="chatmessage"  type="text" name="message" class="userinput" placeholder="Digite uma mensagem">
+				<i class="ri-mic-line"></i>
+			</div>
+		</main>	
+	</div>
+</body>
+</html>
